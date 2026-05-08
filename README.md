@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there 👋 I am Mansi 
+
+About Me
+🎓 B.Tech Graduate passionate about Artificial Intelligence, Machine Learning, and Data Science
+📊 Skilled in Python, Data Analytics, Machine Learning, and Data Visualization
+🤖 Interested in AI-powered applications, predictive modeling, and computer vision
+📚 Currently exploring advanced Machine Learning concepts and solving practical problems using data
+
 
 <!--
 **mansiipandey/mansiipandey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
