@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 B.Tech Graduate, passionate about Artificial Intelligence, Machine Learning, and Data Science<br><br>📊 Skilled in Python, Data Analytics, Machine Learning, and Data Visualization<br><br>🤖 Interested in AI-powered applications, predictive modeling, and computer vision<br><br>📚 Currently exploring advanced Machine Learning concepts and solving practical problems using data<br><br>☕ Surviving on Coffee
+🎓 B.Tech Graduate, passionate about Artificial Intelligence, Machine Learning, and Data Science<br><br>📊 Skilled in Python, Data Analytics, Machine Learning, and Data Visualization<br><br>🤖 Interested in AI-powered applications, predictive modeling, and computer vision<br><br>📚 Currently exploring advanced Machine Learning concepts and solving practical problems using data<br>
 
 
 ## 🌐 Socials:
